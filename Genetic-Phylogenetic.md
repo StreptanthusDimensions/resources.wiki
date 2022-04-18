@@ -1,0 +1,3 @@
+## Phylogenetic
+
+* [Newick phylogenetic tree files](https://ucdavis.app.box.com/folder/96022456092) for the _Streptanthus_ clade, from [Cachao et al](https://doi.org/10.1016/j.ympev.2013.11.018).  You probably want the [pruned tree](https://ucdavis.app.box.com/file/574767245485?s=xkv00ad3673pywf0f1l8w62pexvkynrl) in that folder.
