@@ -4,6 +4,7 @@ Click below to be taken to the relevant page:
 
 * [[Climate|Climate]]
 * [[Genetic and phylogenetic|Genetic-Phylogenetic]]
+* [[Seed|Seed]]
 * [[Protocols|protocols]]
 
 Github has instructions on how to [create wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis) and how to [edit in markdown]()
