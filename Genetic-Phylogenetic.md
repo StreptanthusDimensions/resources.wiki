@@ -5,3 +5,11 @@
 ## Genetic
 
 ### JGI Streptanthus data
+
+* Information on data collection and preliminary results from Adam Healy (includes Fst) is [here](https://drive.google.com/drive/u/0/folders/12gIVlXDFm9Acx-iN2s2ZmRn90F65ASLX)
+* Need links for read data
+
+### S. Diversifolius assembly
+
+
+
