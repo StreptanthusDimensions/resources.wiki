@@ -1,7 +1,7 @@
 ## General Info
 
 * The [Prism](https://www.prism.oregonstate.edu/) database has historical climate data.
-* The []() database has future climate projections
+* The [NEED LINK FOR FLINT]() database has future climate projections
 
 ## Scripts
 
