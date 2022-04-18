@@ -5,7 +5,7 @@
 
 ## Scripts
 
-* Megan has [scripts for downloading data from ClimateNA, Flint, and PRISM](https://github.com/meganbontrager/climate-data-retrieval)
+* Megan has [scripts](https://github.com/meganbontrager/climate-data-retrieval) for downloading/formatting data from ClimateNA, Flint, and PRISM
 
 ## Precompiled data
 
