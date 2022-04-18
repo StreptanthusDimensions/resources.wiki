@@ -10,4 +10,4 @@
 
 ## Precompiled data
 
-* _S. tortuosus_ data for the populations sequenced by JGI has been [downloaded by Megan](https://ucdavis.app.box.com/folder/157471673106)
+* _S. tortuosus_ data for the populations sequenced by JGI [from Megan](https://ucdavis.app.box.com/folder/157471673106)
