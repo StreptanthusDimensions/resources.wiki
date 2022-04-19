@@ -11,5 +11,8 @@
 
 ### S. Diversifolius assembly
 
+* The original assembly and annotations provided by Chris Gassa [here](https://ucdavis.app.box.com/folder/161201151492)
+* The Caulanthus amplexicaulus reference we're using for comparison [here](https://ucdavis.app.box.com/folder/161204664410)
+* The current assembly files [here](https://ucdavis.app.box.com/folder/161203899064)
 
 
