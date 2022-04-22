@@ -4,9 +4,11 @@
 
 ## Genetic
 
-### JGI Streptanthus data
+### JGI _Streptanthus tortuosus_ data
 
-This is a community sequencing project for multiple Brassicaceae species.  Dan Kliebenstein is the PI.  Megan and John have done the majority of sample collection.  Paulo is working on analysis of round 1 data.
+This is a community sequencing project for multiple Brassicaceae species.  Dan Kliebenstein is the PI.
+
+Our group is only involved in the _S. tortuosus_ part of this project. Megan and John have done the majority of sample collection.  Paulo is working on analysis of round 1 data.
 
 #### Round 1
 
