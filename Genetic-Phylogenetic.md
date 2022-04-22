@@ -8,7 +8,7 @@
 
 This is a community sequencing project for multiple Brassicaceae species.  Dan Kliebenstein is the PI.
 
-Our group is only involved in the _S. tortuosus_ part of this project. Megan and John have done the majority of sample collection.  Paulo is working on analysis of round 1 data.
+Our group is only involved in the _S. tortuosus_ part of this project. Megan Bontrager and John Davis have done the majority of sample collection.  Paulo Magalang is working on analysis of round 1 data.
 
 #### Round 1
 
