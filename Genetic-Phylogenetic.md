@@ -6,10 +6,20 @@
 
 ### JGI Streptanthus data
 
-* Information on data collection and preliminary results from Adam Healy (includes Fst) is [here](https://drive.google.com/drive/u/0/folders/12gIVlXDFm9Acx-iN2s2ZmRn90F65ASLX)
+This is a community sequencing project for multiple Brassicaceae species.  Dan Kliebenstein is the PI.  Megan and John have done the majority of sample collection.  Paulo is working on analysis of round 1 data.
+
+#### Round 1
+
+* Round 1 was a pilot round to help JGI determine populations for further sequencing.  In Round 1, an average of three maternal families (range 1 to 4) from 29 populations were collected.  Information on which populations were used is [here](https://docs.google.com/spreadsheets/d/1WmbOAGfCrxXBWLwNws1WGN0XNy8W0wXcRVUK33kb4f0/edit#gid=0)
+* 9 - 20 half-sibs were pooled from each maternal family.  These pooled half-sibs were sequenced.
+* Preliminary results from Adam Healy (includes Fst) is [here](https://drive.google.com/drive/u/0/folders/11AdaZOOn9BEr2xLkuZcF3ieuQ5RaRCe3)
 * Need links for read data
 
-### S. Diversifolius assembly
+#### Round 2
+
+Round 2 will include transcriptome and deeper genomic sequencing for 8 - 10 populations.  As of Spring, 2022, most plants have been collected.
+
+### _S. Diversifolius_ assembly
 
 * The original assembly and annotations provided by Chris Gassa [here](https://ucdavis.app.box.com/folder/161201151492)
 * The Caulanthus amplexicaulus reference we're using for comparison [here](https://ucdavis.app.box.com/folder/161204664410)
