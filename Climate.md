@@ -17,4 +17,4 @@ See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrage
 ## Precompiled data
 
 * _S. tortuosus_ data for the populations sequenced by JGI [from Megan](https://ucdavis.app.box.com/folder/157471673106)
-* _Data for populations included in hydrothermal and screenhouse fitness experiments [from Megan](https://ucdavis.box.com/s/gmpbjzprzbswqukbal1gf2e8bxtbykwg).
+* Data for populations included in hydrothermal and screenhouse fitness experiments [from Megan](https://ucdavis.box.com/s/gmpbjzprzbswqukbal1gf2e8bxtbykwg).
