@@ -2,9 +2,9 @@
 
 ## data sources
 
-* The [Prism](https://www.prism.oregonstate.edu/) database has historical climate data.
-* The [FlintBCM](https://ca.water.usgs.gov/projects/reg_hydro/basin-characterization-model.html) database has downsampled data specific for California
-* The [ClimateNA](https://sites.ualberta.ca/~ahamann/data/climatena.html) database has historical data and climate projections.
+* The [Prism](https://www.prism.oregonstate.edu/) database has past climate data. Pros: recent years are added quite quickly, supplies daily data. Cons: no CWD, no future projections, not downscaled to topography, download process makes it tedious to download many timepoints.
+* The [FlintBCM](https://ca.water.usgs.gov/projects/reg_hydro/basin-characterization-model.html) database has downsampled data specific for California. Pros: fine spatial resolution, hydrological variables and CWD available. Cons: .nc files are a bit clunky to access, only extends through 2016.
+* The [ClimateNA](https://sites.ualberta.ca/~ahamann/data/climatena.html) database has historical data and climate projections. Pros: many variables, downscaled to topography, GUI available for PC. Cons: longer lag than PRISM for addition of recent years.
 * The [Cal-Adapt](https://cal-adapt.org/) database has climate projections.
 
 See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrager/climate-data-retrieval/blob/master/README.md) for detailed information on these different data sources.
@@ -17,3 +17,4 @@ See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrage
 ## Precompiled data
 
 * _S. tortuosus_ data for the populations sequenced by JGI [from Megan](https://ucdavis.app.box.com/folder/157471673106)
+* _Data for populations included in hydrothermal and screenhouse fitness experiments [from Megan](https://ucdavis.box.com/s/gmpbjzprzbswqukbal1gf2e8bxtbykwg).
