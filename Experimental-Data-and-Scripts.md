@@ -14,8 +14,8 @@ The goal of these experiments was to define a hydrothermal germination curve for
 
 ## Germination Fitness (Arquel, Sam, Annie)
 
-* ibutton data
-* plant data
+* Round 1
+* Round 2
 
 ## Germination Phenology (Arquel, Sam, Annie)
 
