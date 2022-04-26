@@ -14,10 +14,32 @@ The goal of these experiments was to define a hydrothermal germination curve for
 
 ## Germination Fitness (Arquel, Sam, Annie)
 
-* Round 1
+### Data
+* Round 1 [Fruit Counts](https://ucdavis.app.box.com/file/936550120192)
+* Round 1 [Biomass](https://ucdavis.app.box.com/file/850799374242)
+* Round 1 [Reproductive Success](https://ucdavis.app.box.com/file/849179647722)
+* Round 1 [Size-Pheno](https://ucdavis.app.box.com/folder/156415576175)
 * Round 2
 
+### Code
+* [Scripts](https://github.com/StreptanthusDimensions/GermPhenoFitness/tree/main/Germination.Timing/Scripts) for prepping and analyzing germination phenology and fitness round 1 data.
+
+### Results
+* Round 1 [Compiled Size-Pheno Data](https://github.com/StreptanthusDimensions/GermPhenoFitness/blob/main/Germination.Timing/Raw.Data/Germfit.Size.Pheno.Surveys.Compiled.csv)
+* [Merged Dataset](https://github.com/StreptanthusDimensions/GermPhenoFitness/blob/main/Germination.Timing/Formatted.Data/all.reproductive.data.csv) that includes phenology and fitness data for individuals in round 1 of both experiments.
+
 ## Germination Phenology (Arquel, Sam, Annie)
+
+### Data
+* Planting Date can't find on Box only on Github
+* [Germination Date](https://ucdavis.app.box.com/file/771586400608)
+* [iButton Data](https://ucdavis.app.box.com/folder/130495918855)
+
+### Code
+* [Scripts](https://github.com/StreptanthusDimensions/GermPhenoFitness/tree/main/Germination.Timing/Scripts) for prepping and analyzing germination phenology and fitness round 1 data.
+
+### Results
+* [Germination Phenology](https://github.com/StreptanthusDimensions/GermPhenoFitness/blob/main/Germination.Timing/Formatted.Data/germ.pheno.formatted.csv) formatted data with all errors corrected.
 
 ## Herbarium Fitness and Niche Evolution (Megan and Sharon)
 
