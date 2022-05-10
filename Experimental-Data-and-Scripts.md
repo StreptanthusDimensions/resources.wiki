@@ -13,6 +13,7 @@ The goal of these experiments was to define a hydrothermal germination curve for
 ## Hydrothermal RNA-seq (John)
 
 ## Germination Fitness (Arquel, Sam, Annie)
+Building off of the Germination Phenology experiment, the goal of this experiment was to study if variation in germination timing, impact a species reproductive fitness.
 
 ### Data
 * Round 1 [Fruit Counts](https://ucdavis.app.box.com/file/936550120192)
@@ -29,6 +30,7 @@ The goal of these experiments was to define a hydrothermal germination curve for
 * [Merged Dataset](https://github.com/StreptanthusDimensions/GermPhenoFitness/blob/main/Germination.Timing/Formatted.Data/all.reproductive.data.csv) that includes phenology and fitness data for individuals in round 1 of both experiments.
 
 ## Germination Phenology (Arquel, Sam, Annie)
+The goal of this experiment was to define a germination niche for various species/populations of Streptanthus and Caulanthus when germination triggering rains are varied throughout a season. Once these niches are defined, we can predict how these species will be affected by dramatic changes in climate.
 
 ### Data
 * Planting Date can't find on Box only on Github
