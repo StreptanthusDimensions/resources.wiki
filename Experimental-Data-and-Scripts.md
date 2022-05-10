@@ -13,7 +13,7 @@ The goal of these experiments was to define a hydrothermal germination curve for
 ## Hydrothermal RNA-seq (John)
 
 ## Germination Fitness (Arquel, Sam, Annie)
-Building off of the Germination Phenology experiment, the goal of this experiment was to study if variation in germination timing, impact a species reproductive fitness.
+Building off of the Germination Phenology experiment, the goal of this experiment was to study if variation in germination timing, impacts a species's reproductive fitness.
 
 ### Data
 * Round 1 [Fruit Counts](https://ucdavis.app.box.com/file/936550120192)
