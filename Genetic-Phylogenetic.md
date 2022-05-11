@@ -13,7 +13,7 @@ Our group is only involved in the _S. tortuosus_ part of this project. Megan Bon
 #### Round 1
 
 * Round 1 was a pilot round to help JGI determine populations for further sequencing.  In Round 1, an average of three maternal families (range 1 to 4) from 29 populations were collected.  Information on which populations were used is [here](https://docs.google.com/spreadsheets/d/1WmbOAGfCrxXBWLwNws1WGN0XNy8W0wXcRVUK33kb4f0/edit#gid=0)
-* 9 - 20 half-sibs were pooled from each maternal family.  These pooled half-sibs were sequenced.
+* One individual from each maternal family was sequenced.
 * Average sequence coverage is 25X
 * Preliminary results from Adam Healy (includes Fst) is [here](https://drive.google.com/drive/u/0/folders/11AdaZOOn9BEr2xLkuZcF3ieuQ5RaRCe3)
 * Need links for read data
