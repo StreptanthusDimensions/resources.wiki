@@ -12,6 +12,17 @@ The goal of these experiments was to define a hydrothermal germination curve for
 
 ## Hydrothermal RNA-seq (John)
 
+The goal of these experiments was to obtain expression levels of genes which are being differentially expressed under different germination conditions. Following the 2 initial pilot rounds and 1 full round of hydrothermal germination experiments, RNA was collected in rounds 2 and 3 of hydrothermal germination with seeds being collected 24 hours after start of treatment
+
+* Sample descriptions
+  * [Round 2](https://ucdavis.box.com/s/d34t0wm85e1ttiz57kjf1rqsohug9byj)
+  * [Round 3](https://ucdavis.box.com/s/oxcpjd0fctv281jds40hm3vrq6cjthqa)
+
+* RNA-Seq Data
+  * [Round 2](https://ucdavis.box.com/s/tmf2hmtydag0n60xeto889lb0jt7oynf)
+  * Round 3 is still being sequenced
+
+
 ## Germination Fitness (Arquel, Sam, Annie)
 Building off of the Germination Phenology experiment, the goal of this experiment was to study if variation in germination timing, impacts a species' reproductive fitness.
 
