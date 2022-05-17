@@ -45,6 +45,23 @@ The goal of this experiment was to define a germination niche for various specie
 
 ## Herbarium Fitness and Niche Evolution (Megan and Sharon)
 
+### Data on Box (collecting, merging, pre-analysis)
+* [Specimen images and counting files](https://ucdavis.box.com/s/5vlkcwm83kv3m41wavjgscaxu8wxyrr8)
+* [Raw data collected from images (besides counts), structure lookup tables, climate data](https://ucdavis.box.com/s/s9beus7e44qnqd1xqlv63qr1j45cpymc)
+* [Pre-analysis data](https://ucdavis.box.com/s/i4elpzssogkbcxzdaokxv26xyo8adidu): includes [merged climate data](https://ucdavis.box.com/s/9wdn2qs8qj04l5wc5jv8zpjfqhipt37s), [summarized climate data](https://ucdavis.box.com/s/zv3zhflnev7icvyczezwtkvc5ofnpv7i), [merged count data](https://ucdavis.box.com/s/p54y5hhoy9r5ippbsnkwv0zlpmgdbe77), [merged size data](https://ucdavis.box.com/s/stgvoizxzcj0ipwlr83l83ctwd2gbkpt), and [georeferences](https://ucdavis.box.com/s/ps67op1b79wckak1k5din7ke8mg57sb0).
+
+### Code on Box (to check data collection progress, clean/merge data)
+
+
+### Data on GitHub (used for analysis)
+* [Specimen data](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/compiled_specimen_data.csv)
+* [Climate data](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/climate_summaries.csv)
+* Species-level covariates including [bareness](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/bareness.csv), [elevations](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/elevation_ranges.csv), [herbivory](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/herbivory_proportions.csv), and [serpentine affinity](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/serpentine_affinity.csv).
+* [Random effect levels](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/re_levels.csv)
+
+### Code on GitHub (for analyses)
+
+
 ## Seed Trait Evolution (Danielle)
 
 ## Vernalization (Megan)
