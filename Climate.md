@@ -18,4 +18,4 @@ See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrage
 
 * _S. tortuosus_ data for the populations sequenced by JGI [from Megan](https://ucdavis.app.box.com/folder/157471673106)
 * Data for populations included in hydrothermal and screenhouse fitness experiments [from Megan](https://ucdavis.box.com/s/gmpbjzprzbswqukbal1gf2e8bxtbykwg).
-* [NCDC data[(https://ucdavis.app.box.com/folder/163264880953) pulled and compiled in 2017 for STTO life history NSF proposal and used in Gremer et al. 2020 J.Eco.  See NOAA_STTOlocations_raw.xlsx which has a metadata tab for more info.  
+* [NCDC data](https://ucdavis.app.box.com/folder/163264880953) pulled and compiled in 2017 for STTO life history NSF proposal and used in Gremer et al. 2020 J.Eco.  See NOAA_STTOlocations_raw.xlsx which has a metadata tab for more info.  
