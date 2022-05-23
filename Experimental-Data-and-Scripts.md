@@ -23,7 +23,7 @@ The goal of these experiments was to obtain expression levels of genes which are
   * Round 3 is still being sequenced
 
 
-## Germination Fitness (Arquel, Sam, Annie)
+## Germination Fitness (Arquel, Sam, Annie, Jenny)
 Building off of the Germination Phenology experiment, the goal of this experiment was to study if variation in germination timing, impacts a species' reproductive fitness.
 
 ### Data
@@ -40,7 +40,7 @@ Building off of the Germination Phenology experiment, the goal of this experimen
 * Round 1 [Compiled Size-Pheno Data](https://github.com/StreptanthusDimensions/GermPhenoFitness/blob/main/Germination.Timing/Raw.Data/Germfit.Size.Pheno.Surveys.Compiled.csv)
 * [Merged Dataset](https://github.com/StreptanthusDimensions/GermPhenoFitness/blob/main/Germination.Timing/Formatted.Data/all.reproductive.data.csv) that includes phenology and fitness data for individuals in round 1 of both experiments.
 
-## Germination Phenology (Arquel, Sam, Annie)
+## Germination Phenology (Arquel, Sam, Annie, Jenny)
 The goal of this experiment was to define a germination niche for various species/populations of Streptanthus and Caulanthus when germination triggering rains are varied throughout a season. Once these niches are defined, we can predict how these species will be affected by dramatic changes in climate.
 
 ### Data
