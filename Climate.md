@@ -7,7 +7,7 @@
 * The [ClimateNA](https://sites.ualberta.ca/~ahamann/data/climatena.html) database has historical data and climate projections. Pros: many variables, downscaled to topography, GUI available for PC. Cons: longer lag than PRISM for addition of recent years.
 * The [Cal-Adapt](https://cal-adapt.org/) database has climate projections.
 * The [National Climatic Data Center](https://www.ncdc.noaa.gov/cdo-web/datasets), NCDC, has weather stations that may have daily, and sometimes hourly, temp and precip data.  Pros: better temporal resolution data, Cons: may or may not be a station near desired locations, vary in temporal coverage, clunky interface.  The [mapping tool](https://www.ncei.noaa.gov/maps/daily/) can be useful for exploring locations with data.
-* [NOAA] (https://www.ncdc.noaa.gov/cdo-web/search) has daily climate data that can be searched by zip code. Data covers more years than PRISM for daily data.
+* [NOAA](https://www.ncdc.noaa.gov/cdo-web/search) has daily climate data that can be searched by zip code. Data covers more years than PRISM for daily data.
 
 See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrager/climate-data-retrieval/blob/master/README.md) for detailed information on these different data sources.
 
