@@ -60,7 +60,13 @@ The goal of this experiment was to define a germination niche for various specie
 * [Round 1 Planting Date](https://ucdavis.box.com/s/i7z2wnlpwfgtqgv0vmbprl16aoizzz1q)
 * [Round 1 Germination Date](https://ucdavis.app.box.com/file/771586400608)
 * [Round 1 iButton Data](https://ucdavis.app.box.com/folder/130495918855)
+* [Round 1 TDR Data (https://ucdavis.box.com/s/7bijd89b85by5moanpah279zjo8da2eh)
+* [Round 1 Cone Weighing] (https://ucdavis.box.com/s/c5p9114mhmjutisjcwsz92dlegvkbzql)
 
+* [Round 2 iButton Data](https://ucdavis.box.com/s/5ol1ozm89f6dlrt4gxaewlxq4xbk455a)
+* [Round 2 Germination Date](https://ucdavis.box.com/s/5ks8p1w53eu79y02axcjbfrpn6c7d1bm)
+* [Round 2 Cone Weighing](https://ucdavis.box.com/s/d57k676ksid57xmok9078fdaf06bq2we)
+* [Round 2 Soil Moisture](https://ucdavis.box.com/s/rw320brgk3z6heb1gd4bfq5mxsexf6a5)
 ### Code
 * [Scripts](https://github.com/StreptanthusDimensions/GermPhenoFitness/tree/main/Germination.Timing/Scripts) for prepping and analyzing germination phenology and fitness round 1 data.
 
