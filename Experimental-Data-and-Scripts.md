@@ -16,7 +16,6 @@ The goal of these experiments was to define a hydrothermal germination curve for
 ### Code
 * [Scripts](https://github.com/StreptanthusDimensions/hydrothermal-all-species) for prepping and analyzing hydrothermal germination rounds 1, 2, 3 data.
 * [Scripts](https://github.com/StreptanthusDimensions/strep.pop.HTG) for prepping and analyzing S. tort pops and Speakman's pilot data.
-...
 
 ## Hydrothermal RNA-seq (John)
 
