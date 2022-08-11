@@ -60,7 +60,7 @@ The goal of this experiment was to define a germination niche for various specie
 * [Round 1 Planting Date](https://ucdavis.box.com/s/i7z2wnlpwfgtqgv0vmbprl16aoizzz1q)
 * [Round 1 Germination Date](https://ucdavis.app.box.com/file/771586400608)
 * [Round 1 iButton Data](https://ucdavis.app.box.com/folder/130495918855)
-* [Round 1 TDR Data] (https://ucdavis.box.com/s/7bijd89b85by5moanpah279zjo8da2eh)
+* [Round 1 TDR Data](https://ucdavis.box.com/s/7bijd89b85by5moanpah279zjo8da2eh)
 * [Round 1 Cone Weighing](https://ucdavis.box.com/s/c5p9114mhmjutisjcwsz92dlegvkbzql)
 
 * [Round 2 iButton Data](https://ucdavis.box.com/s/5ol1ozm89f6dlrt4gxaewlxq4xbk455a)
