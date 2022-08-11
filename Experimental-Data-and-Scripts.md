@@ -57,9 +57,9 @@ Building off of the Germination Phenology experiment, the goal of this experimen
 The goal of this experiment was to define a germination niche for various species/populations of Streptanthus and Caulanthus when germination triggering rains are varied throughout a season. Once these niches are defined, we can predict how these species will be affected by dramatic changes in climate.
 
 ### Data
-* [Planting Date](https://ucdavis.box.com/s/i7z2wnlpwfgtqgv0vmbprl16aoizzz1q)
-* [Germination Date](https://ucdavis.app.box.com/file/771586400608)
-* [iButton Data](https://ucdavis.app.box.com/folder/130495918855)
+* [Round 1 Planting Date](https://ucdavis.box.com/s/i7z2wnlpwfgtqgv0vmbprl16aoizzz1q)
+* [Round 1 Germination Date](https://ucdavis.app.box.com/file/771586400608)
+* [Round 1 iButton Data](https://ucdavis.app.box.com/folder/130495918855)
 
 ### Code
 * [Scripts](https://github.com/StreptanthusDimensions/GermPhenoFitness/tree/main/Germination.Timing/Scripts) for prepping and analyzing germination phenology and fitness round 1 data.
