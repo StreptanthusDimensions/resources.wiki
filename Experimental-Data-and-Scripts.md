@@ -4,14 +4,14 @@ This page is for pointers and summaries of data collected as part of this projec
 The goal of these experiments was to define a hydrothermal germination curve for each species/population.  Once this is defined then we can answer questions about evolution of different germination niches, how that relates to home habitats, and the possible effects of climate change on germination behavior.
 
 ### Data
-* [Pilot 1](https://ucdavis.app.box.com/folder/73165167827)Speakman's Project
-* [Pilot 2](https://ucdavis.app.box.com/folder/102868781637)Pilot Data
+* [Pilot 1](https://ucdavis.app.box.com/folder/73165167827) Speakman's Project
+* [Pilot 2](https://ucdavis.app.box.com/folder/102868781637) Pilot Data
 * [Viability Testing](https://ucdavis.app.box.com/folder/129608311785)
 * [Seed Nicking Pilot](https://github.com/StreptanthusDimensions/hydrothermal-all-species/tree/master/seed.nicking.pilot)
-* [Round 1](https://ucdavis.app.box.com/folder/115969879294)Raw Data
-* [Round 2](https://ucdavis.app.box.com/folder/129563040469)Raw Data
+* [Round 1](https://ucdavis.app.box.com/folder/115969879294) Raw Data
+* [Round 2](https://ucdavis.app.box.com/folder/129563040469) Raw Data
 * [Round 3](https://ucdavis.app.box.com/folder/147881856511?s=kuk9j2vswseeaephyf0u7aon44860276)Raw Data
-* [S. tort pops](https://ucdavis.app.box.com/folder/165363558830)Raw Data
+* [S. tort pops](https://ucdavis.app.box.com/folder/165363558830) Raw Data
 
 ### Code
 * [Scripts](https://github.com/StreptanthusDimensions/hydrothermal-all-species) for prepping and analyzing hydrothermal germination rounds 1, 2, 3 data.
@@ -88,6 +88,6 @@ The goal of this experiment was to define a germination niche for various specie
 ## Pilot Studies
 
 ### Data
-* [Pilot 1](https://ucdavis.app.box.com/folder/86393700406)Stratification Germination
-* [Pilot 2](https://ucdavis.app.box.com/folder/86393728815)Photoperiod Germination
-* [Pilot 3](https://ucdavis.app.box.com/folder/56564316953)Germination Trial
+* [Pilot 1](https://ucdavis.app.box.com/folder/86393700406) Stratification Germination
+* [Pilot 2](https://ucdavis.app.box.com/folder/86393728815) Photoperiod Germination
+* [Pilot 3](https://ucdavis.app.box.com/folder/56564316953) Germination Trial
