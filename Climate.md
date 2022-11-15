@@ -14,9 +14,12 @@ See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrage
 
 * Megan has [scripts and info](https://github.com/meganbontrager/climate-data-retrieval) for downloading/formatting data from ClimateNA, Flint, and PRISM
 * Sam has [example code](https://github.com/StreptanthusDimensions/strep.pop.HTG/blob/main/Code/CalAdapt.code.R) for downloading data from Cal-Adapt
+* Sam's [example code](https://github.com/StreptanthusDimensions/HTG.sp.vs.pops/blob/main/Scripts/climate.space.code.R)for pulling data from Flint files.
 
 ## Precompiled data
 
 * _S. tortuosus_ data for the populations sequenced by JGI [from Megan](https://ucdavis.app.box.com/folder/157471673106)
 * Data for populations included in hydrothermal and screenhouse fitness experiments [from Megan](https://ucdavis.box.com/s/gmpbjzprzbswqukbal1gf2e8bxtbykwg).
-* [NCDC data](https://ucdavis.app.box.com/folder/163264880953) pulled and compiled in 2017 for STTO life history NSF proposal and used in Gremer et al. 2020 J.Eco.  See NOAA_STTOlocations_raw.xlsx which has a metadata tab for more info.  
+* [NCDC data](https://ucdavis.app.box.com/folder/163264880953) pulled and compiled in 2017 for STTO life history NSF proposal and used in Gremer et al. 2020 J.Eco.  See NOAA_STTOlocations_raw.xlsx which has a metadata tab for more info.
+* Flint data files from 2011-2016 can be found on [Box](https://ucdavis.app.box.com/folder/146231959671).
+* Flint files for years prior to 2011 are located on the desktop in the Gremer Lab.  
