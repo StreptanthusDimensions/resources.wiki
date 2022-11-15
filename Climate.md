@@ -14,7 +14,7 @@ See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrage
 
 * Megan has [scripts and info](https://github.com/meganbontrager/climate-data-retrieval) for downloading/formatting data from ClimateNA, Flint, and PRISM
 * Sam has [example code](https://github.com/StreptanthusDimensions/strep.pop.HTG/blob/main/Code/CalAdapt.code.R) for downloading data from Cal-Adapt
-* Sam's [example code](https://github.com/StreptanthusDimensions/HTG.sp.vs.pops/blob/main/Scripts/climate.space.code.R)for pulling data from Flint files.
+* Sam's [example code](https://github.com/StreptanthusDimensions/HTG.sp.vs.pops/blob/main/Scripts/climate.space.code.R) for pulling data from Flint files.
 
 ## Precompiled data
 
