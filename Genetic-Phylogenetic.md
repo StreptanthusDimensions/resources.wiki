@@ -26,7 +26,8 @@ Round 2 will include transcriptome and deeper genomic sequencing for 8 - 10 popu
 
 * The original assembly and annotations provided by Chris Gassa [here](https://ucdavis.app.box.com/folder/161201151492)
 * The Caulanthus amplexicaulus reference we're using for comparison [here](https://ucdavis.app.box.com/folder/161204664410)
-* The current assembly files [here](https://ucdavis.app.box.com/folder/161203899064)
+* The first attempt assembly files [here](https://ucdavis.app.box.com/folder/161203899064)
+* The current assembly files [here](https://ucdavis.app.box.com/folder/190583930929)
 * Bioproject associated with this branch of project [PRJNA283414](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA283414)
 * SRA submission ID of HiC sequencing __SUB10086900__ (_currently not released to public_)
 
