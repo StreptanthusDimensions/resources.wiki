@@ -4,8 +4,7 @@ This page is for pointers and summaries of data collected as part of this projec
 The goal of these experiments was to define a hydrothermal germination curve for each species/population.  Once this is defined then we can answer questions about evolution of different germination niches, how that relates to home habitats, and the possible effects of climate change on germination behavior.
 
 ### Data
-* [Pilot 1](https://ucdavis.app.box.com/folder/73165167827) Speakman's Project
-* [Pilot 2](https://ucdavis.app.box.com/folder/102868781637) Pilot Data
+* [Pilot 1](https://ucdavis.app.box.com/folder/102868781637) Pilot Data
 * [Viability Testing](https://ucdavis.app.box.com/folder/129608311785)
 * [Seed Nicking Pilot](https://github.com/StreptanthusDimensions/hydrothermal-all-species/tree/master/seed.nicking.pilot)
 * [Round 1](https://ucdavis.app.box.com/folder/115969879294) Raw Data
@@ -103,3 +102,5 @@ The goal of this experiment was to define a germination niche for various specie
 * [Photoperiod Germination](https://ucdavis.app.box.com/folder/86393728815)
 * [Germination Trial](https://ucdavis.app.box.com/folder/56564316953)
 * [Cold Stratification Experiment](https://ucdavis.app.box.com/folder/11758962352)
+* [Hydrothermal Germination Pilot](https://ucdavis.app.box.com/folder/73165167827) Speakman's Project
+* [Thermal Germination Pilot](https://ucdavis.app.box.com/folder/49001012989) Lauren Okafor's Project
