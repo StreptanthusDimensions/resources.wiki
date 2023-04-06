@@ -99,6 +99,7 @@ The goal of this experiment was to define a germination niche for various specie
 ## Pilot Studies
 
 ### Data
-* [Pilot 1](https://ucdavis.app.box.com/folder/86393700406) Stratification Germination
-* [Pilot 2](https://ucdavis.app.box.com/folder/86393728815) Photoperiod Germination
-* [Pilot 3](https://ucdavis.app.box.com/folder/56564316953) Germination Trial
+* [Stratification Germination](https://ucdavis.app.box.com/folder/86393700406)
+* [Photoperiod Germination](https://ucdavis.app.box.com/folder/86393728815)
+* [Germination Trial](https://ucdavis.app.box.com/folder/56564316953)
+* [Cold Stratification Experiment](https://ucdavis.app.box.com/folder/11758962352)
