@@ -23,4 +23,8 @@ See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrage
 * Data for populations included in hydrothermal and screenhouse fitness experiments [from Megan](https://ucdavis.box.com/s/gmpbjzprzbswqukbal1gf2e8bxtbykwg).
 * [NCDC data](https://ucdavis.app.box.com/folder/163264880953) pulled and compiled in 2017 for STTO life history NSF proposal and used in Gremer et al. 2020 J.Eco.  See NOAA_STTOlocations_raw.xlsx which has a metadata tab for more info.
 * Flint data files from 2011-2016 can be found on [Box](https://ucdavis.app.box.com/folder/146231959671).
-* Flint files for years prior to 2011 are located on the desktop in the Gremer Lab.  
+* Flint files for years prior to 2011 are located on the desktop in the Gremer Lab.
+
+## Climate Repository
+
+* Scripts to gather data, information about precompiled data, and climate space graphing can now be found in the [Climate GitHub repository](https://github.com/StreptanthusDimensions/Climate)    
