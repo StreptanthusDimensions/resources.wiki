@@ -16,6 +16,9 @@ The goal of these experiments was to define a hydrothermal germination curve for
 * [Scripts](https://github.com/StreptanthusDimensions/hydrothermal-all-species) for prepping and analyzing hydrothermal germination rounds 1, 2, 3 data.
 * [Scripts](https://github.com/StreptanthusDimensions/strep.pop.HTG) for prepping and analyzing S. tort pops and Speakman's pilot data.
 
+### Presentations
+* Aadia Moseley-McCloud's [Presentation](https://ucdavis.app.box.com/file/994855040590) on S. tort pops thermal germination experiment.
+
 ## Hydrothermal RNA-seq (John)
 
 The goal of these experiments was to obtain expression levels of genes which are being differentially expressed under different germination conditions. Following the 2 initial pilot rounds and 1 full round of hydrothermal germination experiments, RNA was collected in rounds 2 and 3 of hydrothermal germination with seeds being collected 24 hours after start of treatment
