@@ -110,3 +110,4 @@ The goal of this experiment was to define a germination niche for various specie
 * [Hydrothermal Germination Pilot](https://ucdavis.app.box.com/folder/73165167827) Speakman's Project
 * [Thermal Germination Pilot](https://ucdavis.app.box.com/folder/49001012989) Lauren Okafor's Project
 * [Afterripening Study](https://ucdavis.app.box.com/folder/78894283361) Adrianna Ng's Project [Presentation](https://ucdavis.app.box.com/file/771716533863)
+* [Temperature and Stratification Experiment](https://ucdavis.app.box.com/folder/56564316953) Annie Adachi and Siwon Chung Project [Poster](https://ucdavis.app.box.com/file/580595043748)
