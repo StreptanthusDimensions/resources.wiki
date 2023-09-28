@@ -22,8 +22,8 @@ See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrage
 * _S. tortuosus_ data for the populations sequenced by JGI [from Megan](https://ucdavis.app.box.com/folder/157471673106)
 * Data for populations included in hydrothermal and screenhouse fitness experiments [from Megan](https://ucdavis.box.com/s/gmpbjzprzbswqukbal1gf2e8bxtbykwg).
 * [NCDC data](https://ucdavis.app.box.com/folder/163264880953) pulled and compiled in 2017 for STTO life history NSF proposal and used in Gremer et al. 2020 J.Eco.  See NOAA_STTOlocations_raw.xlsx which has a metadata tab for more info.
-* Flint data files from 2011-2016 can be found on [Box](https://ucdavis.app.box.com/folder/146231959671).
-* Flint files for years prior to 2011 are located on the desktop in the Gremer Lab.
+* Flint data files from 1895-2022 can be found on [Box](https://ucdavis.app.box.com/folder/223623224469).
+  * For a data set of compiled climate data for every Dimensions population, use this [file](https://ucdavis.app.box.com/file/1292181646998)
 
 ## Climate Repository
 
