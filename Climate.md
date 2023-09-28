@@ -16,7 +16,7 @@ See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrage
 * Sam has [example code](https://github.com/StreptanthusDimensions/strep.pop.HTG/blob/main/Code/CalAdapt.code.R) for downloading data from Cal-Adapt
 * Sam's [example code](https://github.com/StreptanthusDimensions/HTG.sp.vs.pops/blob/main/Scripts/climate.space.code.R) for pulling data from Flint files.
 * Elena's [example code](https://github.com/esuglia/lassen-phenology/blob/master/scripts/climate_data_wrangling/flint_climate_extraction.R) for pulling data from .asc Flint files (ASCII format)
-* John's [code] (https://ucdavis.app.box.com/file/1292187714030) for pulling all the data for Flint's .asc files. Uses a combination of Megan and Elena's code and Population data from Sam
+* John's [code](https://ucdavis.app.box.com/file/1292187714030) for pulling all the data for Flint's .asc files. Uses a combination of Megan and Elena's code and Population data from Sam
 
 ## Precompiled data
 
