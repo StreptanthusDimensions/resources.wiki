@@ -17,7 +17,7 @@ See the [ReadMe on Megan's github climate repo](https://github.com/meganbontrage
 * Sam's [example code](https://github.com/StreptanthusDimensions/HTG.sp.vs.pops/blob/main/Scripts/climate.space.code.R) for pulling data from Flint files.
 * Elena's [example code](https://github.com/esuglia/lassen-phenology/blob/master/scripts/climate_data_wrangling/flint_climate_extraction.R) for pulling data from .asc Flint files (ASCII format)
 * John's [code](https://ucdavis.app.box.com/file/1292187714030) for pulling all the data for Flint's .asc files. Uses a combination of Megan and Elena's code and Population data from Sam.
-* Sam's updated version [https://github.com/StreptanthusDimensions/Climate/blob/main/Scripts/Flint_Data_Extraction_from_Box.Rmd] of John's code above to pull data for Flint's .asc files that works with the updated file structure on Box. 
+* Sam's updated [version](https://github.com/StreptanthusDimensions/Climate/blob/main/Scripts/Flint_Data_Extraction_from_Box.Rmd) of John's code above to pull data for Flint's .asc files that works with the updated file structure on Box. 
 
 ## Precompiled data
 
