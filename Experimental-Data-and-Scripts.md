@@ -36,6 +36,16 @@ The goal of these experiments was to obtain expression levels of genes which are
   * [Round 2](https://ucdavis.box.com/s/tmf2hmtydag0n60xeto889lb0jt7oynf)
   * Round 3 is still being sequenced
 
+## Germination Niche
+
+### Code
+* [Repository](https://github.com/StreptanthusDimensions/hydrothermal-all-species/tree/master/Analyses) associated with analyzing the germination niche of species. Contained within the larger hydrothermal-all-species repository. 
+
+### Working Documents
+* Documents associated with germination niche project found on [Google Drive](https://docs.google.com/document/d/1YCgmtxGTdNAIAYaDVqf1QAs7_SSHa4dGlNa9eevtIsE/edit)
+
+### Presentations
+* Sam Worthy's [Presentation](https://ucdavis.app.box.com/file/1631980110165) from ESA 2024
 
 ## Germination Fitness
 Building off of the Germination Phenology experiment, the goal of this experiment was to study if variation in germination timing, impacts a species' reproductive fitness.
@@ -56,13 +66,16 @@ Building off of the Germination Phenology experiment, the goal of this experimen
 * Round 2 [Biomass](https://ucdavis.app.box.com/folder/175605075467)
 
 ### Code
-* [Scripts](https://github.com/StreptanthusDimensions/GermPhenoFitness/tree/main/Germination.Timing/Scripts) for prepping and analyzing germination phenology and fitness round 1 data.
+* [Scripts](https://github.com/StreptanthusDimensions/GermPhenoFitness/tree/main/Germination.Fitness) for prepping and analyzing germination fitness data.
+* [Repository](https://github.com/StreptanthusDimensions/Germination.Fitness) associated with the published germination fitness manuscript
 
-### Results
-* Round 1 [Compiled Size-Pheno Data](https://github.com/StreptanthusDimensions/GermPhenoFitness/blob/main/Germination.Timing/Raw.Data/Germfit.Size.Pheno.Surveys.Compiled.csv)
-* [Merged Dataset](https://github.com/StreptanthusDimensions/GermPhenoFitness/blob/main/Germination.Timing/Formatted.Data/all.reproductive.data.csv) that includes phenology and fitness data for individuals in round 1 of both experiments.
+### Publication
+* [Preprint of publication](https://www.biorxiv.org/content/10.1101/2024.06.12.598693v1.abstract) 
 
-## Germination Phenology (Arquel, Sam, Annie, Jenny)
+### Working Documents
+* Documents associated with germination fitness/phenology project found on [Google Drive](https://drive.google.com/drive/folders/18GPq8XBnknHZkyIq7A6GolJlcYZSalAX)
+
+## Germination Phenology
 The goal of this experiment was to define a germination niche for various species/populations of Streptanthus and Caulanthus when germination triggering rains are varied throughout a season. Once these niches are defined, we can predict how these species will be affected by dramatic changes in climate.
 
 ### Data
@@ -76,11 +89,16 @@ The goal of this experiment was to define a germination niche for various specie
 * [Round 2 Germination Date](https://ucdavis.box.com/s/5ks8p1w53eu79y02axcjbfrpn6c7d1bm)
 * [Round 2 Cone Weighing](https://ucdavis.box.com/s/d57k676ksid57xmok9078fdaf06bq2we)
 * [Round 2 Soil Moisture](https://ucdavis.box.com/s/rw320brgk3z6heb1gd4bfq5mxsexf6a5)
-### Code
-* [Scripts](https://github.com/StreptanthusDimensions/GermPhenoFitness/tree/main/Germination.Timing/Scripts) for prepping and analyzing germination phenology and fitness round 1 data.
 
-### Results
-* [Germination Phenology](https://github.com/StreptanthusDimensions/GermPhenoFitness/blob/main/Germination.Timing/Formatted.Data/germ.pheno.formatted.csv) formatted data with all errors corrected.
+### Code
+* [Scripts](https://github.com/StreptanthusDimensions/GermPhenoFitness/tree/main/Germination.Phenology) for prepping and analyzing germination phenology data.
+* [Repository](https://github.com/StreptanthusDimensions/Germination.Phenology) associated with the published germination phenology manuscript in Ecology
+
+### Publication
+* [Preprint of publication](https://www.biorxiv.org/content/10.1101/2023.03.22.533835v2.abstract) 
+
+### Working Documents
+* Documents associated with germination fitness/phenology project found on [Google Drive](https://drive.google.com/drive/folders/18GPq8XBnknHZkyIq7A6GolJlcYZSalAX)
 
 ## Herbarium Fitness and Niche Evolution (Megan and Sharon)
 
@@ -91,7 +109,6 @@ The goal of this experiment was to define a germination niche for various specie
 
 ### Code on Box (to check data collection progress, clean/merge data)
 
-
 ### Data on GitHub (used for analysis)
 * [Specimen data](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/compiled_specimen_data.csv)
 * [Climate data](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/climate_summaries.csv)
@@ -99,7 +116,7 @@ The goal of this experiment was to define a germination niche for various specie
 * [Random effect levels](https://github.com/StreptanthusDimensions/herbarium-climate/blob/master/data/re_levels.csv)
 
 ### Code on GitHub (for analyses)
-
+[Repository](https://github.com/StreptanthusDimensions/herbarium-climate) for herbarium associated projects 
 
 ## Seed Trait Evolution (Danielle)
 
@@ -116,3 +133,11 @@ The goal of this experiment was to define a germination niche for various specie
 * [Thermal Germination Pilot](https://ucdavis.app.box.com/folder/49001012989) Lauren Okafor's Project
 * [Afterripening Study](https://ucdavis.app.box.com/folder/78894283361) Adrianna Ng's Project [Presentation](https://ucdavis.app.box.com/file/771716533863)
 * [Temperature and Stratification Experiment](https://ucdavis.app.box.com/folder/56564316953) Annie Adachi and Siwon Chung Project [Poster](https://ucdavis.app.box.com/file/580595043748)
+
+## Process-Based Models
+
+### Code
+[Repository](https://github.com/StreptanthusDimensions/Process-Models) associated with building and running process-based models
+
+### Working Documents
+* Documents associated with germination phenology - germination process-based models on [Google Drive](https://drive.google.com/drive/folders/1DZ0t4zbN5V_wAhc1efNlsStFFn2w2jO0)
