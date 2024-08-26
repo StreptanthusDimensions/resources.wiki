@@ -18,6 +18,7 @@ The goal of these experiments was to define a hydrothermal germination curve for
 
 ### Presentations
 * Aadia Moseley-McCloud's [Presentation](https://ucdavis.app.box.com/file/994855040590) on S. tort pops thermal germination experiment.
+* Sam Worthy's [Presentation](https://ucdavis.app.box.com/file/1631978152335) from ESA 2022
 * Sam Worthy's [Presentation](https://ucdavis.app.box.com/file/1280807404138) from ESA 2023
 
 ### Working Documents
@@ -36,7 +37,7 @@ The goal of these experiments was to obtain expression levels of genes which are
   * Round 3 is still being sequenced
 
 
-## Germination Fitness (Arquel, Sam, Annie, Jenny)
+## Germination Fitness
 Building off of the Germination Phenology experiment, the goal of this experiment was to study if variation in germination timing, impacts a species' reproductive fitness.
 
 ### Data
