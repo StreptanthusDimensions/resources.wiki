@@ -1,6 +1,6 @@
 This page is for pointers and summaries of data collected as part of this project.  Data from outside sources should be on a different page.
 
-## Hydrothermal Germination (Sam and Megan)
+## Hydrothermal Germination
 The goal of these experiments was to define a hydrothermal germination curve for each species/population.  Once this is defined then we can answer questions about evolution of different germination niches, how that relates to home habitats, and the possible effects of climate change on germination behavior.
 
 ### Data
@@ -18,8 +18,12 @@ The goal of these experiments was to define a hydrothermal germination curve for
 
 ### Presentations
 * Aadia Moseley-McCloud's [Presentation](https://ucdavis.app.box.com/file/994855040590) on S. tort pops thermal germination experiment.
+* Sam Worthy's [Presentation](https://ucdavis.app.box.com/file/1280807404138) from ESA 2023
 
-## Hydrothermal RNA-seq (John)
+### Working Documents
+* Documents associated with hydrothermal project found on [Google Drive](https://drive.google.com/drive/folders/1dpUN-0lmTq-O8xubzLe5jwwII4PQQ0GS)
+
+## Hydrothermal RNA-seq
 
 The goal of these experiments was to obtain expression levels of genes which are being differentially expressed under different germination conditions. Following the 2 initial pilot rounds and 1 full round of hydrothermal germination experiments, RNA was collected in rounds 2 and 3 of hydrothermal germination with seeds being collected 24 hours after start of treatment
 
