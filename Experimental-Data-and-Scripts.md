@@ -37,6 +37,7 @@ The goal of these experiments was to obtain expression levels of genes which are
   * Round 3 is still being sequenced
 
 ## Germination Niche
+The goal of this project is to construct the germination niche of each species, determine drivers of niche space and centroids, determine drivers of differences among species in niche space and centroids. All data in this project comes from other studies including: [hydrothermal](https://ucdavis.app.box.com/folder/83203968751), [after-ripening](https://ucdavis.app.box.com/folder/78894283361), [stratification](https://ucdavis.app.box.com/folder/56564316953), and [photoperiod](https://ucdavis.app.box.com/folder/86393728815). Will also include physical dormancy on Danielle De La Pascua completes the experiment.
 
 ### Code
 * [Repository](https://github.com/StreptanthusDimensions/hydrothermal-all-species/tree/master/Analyses) associated with analyzing the germination niche of species. Contained within the larger hydrothermal-all-species repository. 
@@ -133,6 +134,7 @@ The goal of this experiment was to define a germination niche for various specie
 * [Thermal Germination Pilot](https://ucdavis.app.box.com/folder/49001012989) Lauren Okafor's Project
 * [Afterripening Study](https://ucdavis.app.box.com/folder/78894283361) Adrianna Ng's Project [Presentation](https://ucdavis.app.box.com/file/771716533863)
 * [Temperature and Stratification Experiment](https://ucdavis.app.box.com/folder/56564316953) Annie Adachi and Siwon Chung Project [Poster](https://ucdavis.app.box.com/file/580595043748)
+* [Seedling Trait](https://ucdavis.app.box.com/folder/282048527641) data collected by David An and Karen Vo as Davis Young Scholars under the supervision of Sam Worthy and John Davis. [Presentation](https://ucdavis.app.box.com/file/1631990097548). [GitHub](https://github.com/StreptanthusDimensions/David-and-Karen-YSP). [Google Drive](https://drive.google.com/drive/folders/1YkvFR0gw8Nxe4Pcve-RLruEMuW507RUw).
 
 ## Process-Based Models
 
